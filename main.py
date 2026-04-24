@@ -182,11 +182,6 @@ def task3(img_path):
     cv2.destroyAllWindows()
 
 
-
-
-
-
-
 if __name__ == '__main__':
 
     img_path = './test_img.png'
@@ -194,3 +189,4 @@ if __name__ == '__main__':
     task1(img_path)
     task2(img_path)
     task3(img_path)
+    print("success!!")
